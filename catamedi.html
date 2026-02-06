@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Mục Thuốc</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-light bg-white shadow-sm mb-4 px-4">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1 text-primary"><i class="fas fa-heartbeat me-2"></i>MediApp</span>
+            <a href="index.html" class="btn btn-outline-secondary btn-sm">
+                <i class="fas fa-arrow-left me-1"></i> Trang chủ
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h3 class="fw-bold">Danh sách thuốc</h3>
+            <div class="input-group" style="width: 300px;">
+                <span class="input-group-text bg-white"><i class="fas fa-search"></i></span>
+                <input type="text" id="searchInput" class="form-control" placeholder="Tìm tên thuốc..." onkeyup="filterMedicines()">
+            </div>
+        </div>
+
+        <div class="table-container">
+            
+            <div id="loader" class="loader">
+                <div class="spinner-border text-primary" role="status"></div>
+                <span class="ms-3">Đang tải dữ liệu từ Google Sheet...</span>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0" id="medicineTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Tên Thuốc</th>
+                            <th>Hoạt chất</th>
+                            <th>Quy cách</th>
+                            <th>Công dụng</th>
+                            <th>Ghi chú</th>
+                        </tr>
+                    </thead>
+                    <tbody id="medicine-data">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Gọi hàm lấy dữ liệu khi trang tải xong
+        document.addEventListener('DOMContentLoaded', function() {
+            fetchMedicines();
+        });
+    </script>
+</body>
+</html>

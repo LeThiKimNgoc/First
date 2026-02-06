@@ -1,0 +1,48 @@
+:root {
+    --primary-color: #0d6efd;
+    --bg-color: #f0f2f5;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    padding: 20px;
+}
+
+/* Card Styles */
+.welcome-card {
+    background: white;
+    border-radius: 15px;
+    padding: 3rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    margin-top: 50px;
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* Table Styles */
+.table-container {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+
+.table thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Loading */
+.loader {
+    display: none; /* Mặc định ẩn */
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
